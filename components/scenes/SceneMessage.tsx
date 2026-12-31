@@ -7,12 +7,14 @@ import { Heart, Sparkles } from "lucide-react";
 interface SceneMessageProps {
   message: string;
   signOff: string;
+  from: string;
   onNext: () => void;
 }
 
 export default function SceneMessage({
   message,
   signOff,
+  from,
   onNext,
 }: SceneMessageProps) {
   const [typedLength, setTypedLength] = useState(0);
@@ -106,7 +108,10 @@ export default function SceneMessage({
           className="mt-6 flex flex-col items-center border-t border-[#F6C453]/20 pt-5 text-center"
         >
           <p className="font-hand text-2xl text-[#FFE49E]">{signOff}</p>
-          <Heart className="mt-2 h-4 w-4 fill-[#EC407A] text-[#EC407A]" />
+          <p className="mt-1.5 text-xs font-semibold tracking-[0.2em] text-[#F6C453]/90 uppercase">
+            — With wishes from {from}
+          </p>
+          <Heart className="mt-2.5 h-4 w-4 fill-[#EC407A] text-[#EC407A]" />
         </motion.div>
 
         {!done && (

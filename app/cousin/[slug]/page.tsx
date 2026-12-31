@@ -19,7 +19,7 @@ export async function generateMetadata({
   }
   return {
     title: `Happy New Year ${SITE_CONFIG.year}, ${cousin.name}!`,
-    description: `A joyful, animated New Year ${SITE_CONFIG.year} festival welcome crafted for ${cousin.name}.`,
+    description: `A joyful, animated New Year ${SITE_CONFIG.year} festival welcome crafted for ${cousin.name} with wishes from ${cousin.from}.`,
   };
 }
 

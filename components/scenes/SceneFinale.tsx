@@ -8,6 +8,7 @@ interface SceneFinaleProps {
   name: string;
   year: string;
   finaleLine: string;
+  from: string;
   onLaunchFirework: (xPx?: number, yPx?: number) => void;
   onReplay: () => void;
 }
@@ -25,6 +26,7 @@ export default function SceneFinale({
   name,
   year,
   finaleLine,
+  from,
   onLaunchFirework,
   onReplay,
 }: SceneFinaleProps) {
@@ -150,6 +152,15 @@ export default function SceneFinale({
           className="relative mt-4 max-w-[300px] text-sm leading-relaxed text-[#FFF6E5]/90 sm:text-base"
         >
           {finaleLine}
+        </motion.p>
+
+        <motion.p
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.85, duration: 0.65 }}
+          className="font-hand relative mt-3 text-2xl text-[#FFE49E]"
+        >
+          — Warm wishes from {from}
         </motion.p>
 
         <motion.p

@@ -46,6 +46,10 @@ export default function HomePage() {
             </span>
           </Link>
         </div>
+
+        <p className="font-hand mt-7 text-xl text-[#FFE49E]/90">
+          With warm wishes from {SITE_CONFIG.sender}
+        </p>
       </div>
     </main>
   );

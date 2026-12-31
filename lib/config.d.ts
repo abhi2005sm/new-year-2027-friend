@@ -19,6 +19,7 @@ export interface CousinConfig {
   sparkleLine2: string;
   message: string;
   signOff: string;
+  from: string;
   finaleLine: string;
   photos: PhotoCard[];
   balloonWishes: BalloonWish[];
@@ -27,6 +28,7 @@ export interface CousinConfig {
 export const SITE_CONFIG: {
   year: string;
   festivalLabel: string;
+  sender: string;
   audio: {
     src: string;
     volume: number;

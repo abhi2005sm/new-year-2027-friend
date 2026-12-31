@@ -206,6 +206,7 @@ export default function CelebrationExperience({
             <SceneMessage
               message={cousin.message}
               signOff={cousin.signOff}
+              from={cousin.from}
               onNext={() => setScene(4)}
             />
           )}
@@ -228,6 +229,7 @@ export default function CelebrationExperience({
               name={cousin.name}
               year={year}
               finaleLine={cousin.finaleLine}
+              from={cousin.from}
               onLaunchFirework={handleLaunchFirework}
               onReplay={handleReplay}
             />

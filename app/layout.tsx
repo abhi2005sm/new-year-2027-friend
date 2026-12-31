@@ -26,7 +26,7 @@ const caveat = Caveat({
 export const metadata: Metadata = {
   title: "Happy New Year 2027",
   description:
-    "A warm, joyful, animated New Year 2027 festival greeting.",
+    "A warm, joyful, animated New Year 2027 festival greeting with wishes from Abhishek.",
 };
 
 export const viewport: Viewport = {
